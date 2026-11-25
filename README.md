@@ -71,6 +71,22 @@ codex mcp login shiro
 
 Add `https://api.meetshiro.com/mcp` as a remote MCP server (in ChatGPT, through developer mode connectors) and complete the OAuth sign-in. `.mcp.json` in this repository holds the same declaration. No key and no local process are needed.
 
+### A project on your disk
+
+Shiro's desktop app keeps local projects as plain Markdown folders. The Shiro CLI serves one of them over stdio, with no account and no network:
+
+```sh
+npx -y @meetshiro/cli mcp "/path/to/My Book"
+```
+
+## The Shiro skill
+
+The skill in `skills/shiro` teaches an agent how to work on a book in Shiro: read the project card and the outline first, take a long book a chapter at a time, and keep the writer's voice. The Claude plugin and the Gemini extension include it. For other agents:
+
+```sh
+npx skills add meetshiro/shiro-mcp
+```
+
 ## What your agent can do
 
 About 85 tools cover what a writer does in Shiro:
