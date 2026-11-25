@@ -1,0 +1,21 @@
+{
+  "name": "shiro",
+  "displayName": "Shiro",
+  "version": "1.0.0",
+  "description": "Connect to Shiro, a book-writing app, so your agent can read and work on the whole book, with every change kept in History.",
+  "author": {
+    "name": "Shiro",
+    "email": "hello@meetshiro.com"
+  },
+  "homepage": "https://meetshiro.com/agents/",
+  "repository": "https://github.com/meetshiro/shiro-mcp",
+  "license": "MIT",
+  "keywords": ["shiro", "writing", "books", "novel", "manuscript", "mcp"],
+  "logo": "icon.svg",
+  "skills": "./skills/",
+  "mcpServers": {
+    "shiro": {
+      "url": "https://api.meetshiro.com/mcp"
+    }
+  }
+}
