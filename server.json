@@ -3,7 +3,7 @@
   "name": "io.github.meetshiro/shiro",
   "title": "Shiro",
   "description": "Work on your book with any agent: scenes, outline, World, every change kept in History.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://meetshiro.com/agents/?utm_source=official-mcp-registry&utm_medium=directory&utm_campaign=2026-11-distribution",
   "repository": {
     "url": "https://github.com/meetshiro/shiro-mcp",
@@ -13,13 +13,39 @@
     {
       "src": "https://meetshiro.com/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://api.meetshiro.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@meetshiro/cli",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        },
+        {
+          "type": "positional",
+          "valueHint": "project",
+          "description": "Path to the Shiro project folder (plain Markdown on your disk)",
+          "format": "filepath",
+          "isRequired": true
+        }
+      ]
     }
   ]
 }
