@@ -4,6 +4,9 @@
     "name": "Shiro",
     "email": "hello@meetshiro.com"
   },
+  "metadata": {
+    "description": "Shiro's plugin for Claude: connect to Shiro, the book-writing app, and work on your whole book with every change kept in History."
+  },
   "plugins": [
     {
       "name": "shiro",
