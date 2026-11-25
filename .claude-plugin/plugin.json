@@ -10,8 +10,18 @@
   "homepage": "https://meetshiro.com/agents/",
   "repository": "https://github.com/meetshiro/shiro-mcp",
   "license": "MIT",
-  "keywords": ["shiro", "writing", "books", "novel", "manuscript", "mcp"],
+  "keywords": [
+    "shiro",
+    "writing",
+    "books",
+    "novel",
+    "manuscript",
+    "mcp"
+  ],
   "displayName": "Shiro",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://meetshiro.com/privacy/"
+  "privacyPolicyUrl": "https://meetshiro.com/privacy/",
+  "documentationUrl": "https://meetshiro.com/agents/",
+  "supportUrl": "https://meetshiro.com/support/",
+  "termsOfServiceUrl": "https://meetshiro.com/terms/"
 }
