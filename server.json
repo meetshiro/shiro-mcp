@@ -3,7 +3,7 @@
   "name": "io.github.meetshiro/shiro",
   "title": "Shiro",
   "description": "Work on your book with any agent: scenes, outline, World, every change kept in History.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://meetshiro.com/agents/?utm_source=official-mcp-registry&utm_medium=directory&utm_campaign=2026-11-distribution",
   "repository": {
     "url": "https://github.com/meetshiro/shiro-mcp",
@@ -28,7 +28,7 @@
     {
       "registryType": "npm",
       "identifier": "@meetshiro/cli",
-      "version": "0.1.0",
+      "version": "0.1.4",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
