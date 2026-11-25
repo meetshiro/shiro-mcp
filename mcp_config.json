@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shiro": {
+      "serverUrl": "https://api.meetshiro.com/mcp"
+    }
+  }
+}
