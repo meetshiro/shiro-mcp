@@ -11,7 +11,7 @@
   "repository": "https://github.com/meetshiro/shiro-mcp",
   "license": "MIT",
   "keywords": ["shiro", "writing", "books", "novel", "manuscript", "mcp"],
-  "logo": "icon.svg",
+  "logo": "icon.png",
   "skills": "./skills/",
   "mcpServers": {
     "shiro": {
