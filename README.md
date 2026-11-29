@@ -96,9 +96,17 @@ About 85 tools cover what a writer does in Shiro:
 - **Shape**: structure, story beats, revision passes, labels, goals and the style sheet.
 - **Check and publish**: continuity checks, counts, compile, EPUB and print export.
 
+A tool that both reads and changes the book is offered in two: `<name>_read`, marked read only, and `<name>`. Two more tools, `review_apply` and `review_reject`, are the Apply and Reject buttons of Shiro's view in Claude: they are app-only (`_meta.ui.visibility: ["app"]`), hidden from the model, and refused without the ticket only the view is given. The full list, with each tool's description, is in [docs/agents/tools.md](https://github.com/Quentin967/shiro/blob/main/docs/agents/tools.md).
+
 ## How changes are kept
 
-Your agent works on the book as you would, and nothing is lost. Every call is one entry in the project's History, named for the agent, and each scene it changes keeps a version from before and after, so you can restore any of them. Scenes and notes you hide from Shiro stay out of its reach. The agent can also choose to suggest a change instead of making it, with the `suggest` tool: the suggestion waits in Shiro until you apply or reject it, change by change. In Shiro's settings you can limit an agent to suggesting only; it then gets no tool that changes the book. An agent connected by someone who may only suggest on a shared book is limited the same way.
+Your agent works on the book as you would. Every call is one entry in the project's History, named for the agent, and each scene it changes keeps a version from before and after, so you can restore the text of any scene from its History. Scenes and notes you hide from Shiro stay out of its reach.
+
+Some changes cannot be undone, or reach other people, so they wait for your own yes: deleting something for good from the trash, the stash or a scene's snapshots, deleting a skill, accepting or rejecting every suggestion at once, sharing the book with someone, and publishing or taking down an author page. Your client asks you first, or, where it cannot ask, the change waits in Shiro until you apply it. Once you say yes, deleting from the trash, the stash or the snapshots cannot be undone, and History cannot take back what someone you shared the book with has seen.
+
+The agent can also choose to suggest a change instead of making it, with the `suggest` tool: the suggestion waits in Shiro until you apply or reject it, change by change. Only you apply or reject: the Apply and Reject buttons in Shiro's view in Claude are yours alone, and the agent cannot press them. In Shiro's settings you can limit an agent to suggesting only; it then gets no tool that changes the book. An agent connected by someone who may only suggest on a shared book is limited the same way.
+
+If a tool fails or none fits, the agent tells you and offers to send a note to Shiro's team; nothing is sent unless you say yes.
 
 ## Example prompts
 
