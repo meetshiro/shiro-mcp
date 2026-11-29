@@ -10,4 +10,4 @@ Shiro is a book-writing app. The `shiro` MCP server gives you the writer's book.
 - To add prose, write it yourself and insert it with `edit`.
 - A tool named `<name>_read` only reads; `<name>` makes changes.
 - To show the writer their book or progress, call `overview`.
-- If no tool fits or one fails without a clear reason, call `feedback`, then tell the writer.
+- If no tool fits or one fails without a clear reason, tell the writer and offer to send it to Shiro's team with `feedback`; send it only when they say yes.
