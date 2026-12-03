@@ -28,7 +28,11 @@ Then open `/mcp` and sign in to Shiro in the browser. Or install the plugin, whi
 
 ### Claude and Claude Desktop
 
-Settings, Connectors, Add custom connector, then paste `https://api.meetshiro.com/mcp`.
+Open [Shiro in Claude's connectors directory](https://claude.ai/directory/connectors/shiro), connect it, then sign in to Shiro and choose Allow.
+
+If the listing doesn't open, add Shiro as a custom connector: in Claude, open Customize, Connectors, choose Add, then Add custom connector, paste `https://api.meetshiro.com/mcp`, and choose Connect next to Shiro.
+
+On a Team or Enterprise plan, an Owner adds Shiro once for the organization, then each member connects.
 
 ### Gemini CLI
 
