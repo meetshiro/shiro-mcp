@@ -100,7 +100,7 @@ About 85 tools cover what a writer does in Shiro:
 - **Shape**: structure, story beats, revision passes, labels, goals and the style sheet.
 - **Check and publish**: continuity checks, counts, compile, EPUB and print export.
 
-A tool that both reads and changes the book is offered in two: `<name>_read`, marked read only, and `<name>`. Two more tools, `review_apply` and `review_reject`, are the Apply and Reject buttons of Shiro's view in Claude: they are app-only (`_meta.ui.visibility: ["app"]`), hidden from the model, and refused without the ticket only the view is given. The full list, with each tool's description, is in [docs/agents/tools.md](https://github.com/meetshiro/shiro/blob/main/docs/agents/tools.md).
+A tool that both reads and changes the book is offered in two: `<name>_read`, marked read only, and `<name>`. Two more tools, `review_apply` and `review_reject`, are the Apply and Reject buttons of Shiro's view in Claude: they are app-only (`_meta.ui.visibility: ["app"]`), hidden from the model, and refused without the ticket only the view is given. The full list, with each tool's description, is in [docs/agents/tools.md](https://github.com/meetshiro/shiro-desktop/blob/main/docs/agents/tools.md).
 
 ## How changes are kept
 
