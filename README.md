@@ -1,6 +1,6 @@
 # Shiro MCP connector
 
-Connect your AI assistant to [Shiro](https://meetshiro.com/?utm_source=github&utm_medium=directory&utm_campaign=2026-11-distribution), a book-writing app for novels and long non-fiction, in English and French.
+Connect your AI assistant to [Shiro](https://meetshiro.com/?utm_source=github&utm_medium=directory&utm_campaign=2026-11-distribution), a book-writing app for novels and long non-fiction, in English, French, German, Spanish, Hindi and Japanese.
 
 Your agent can read your whole book: the outline, every scene, your characters and places, your style sheet and your notes. Ask it to find where a character was last seen, check a timeline, count how often a phrase comes back, or tighten a scene.
 
